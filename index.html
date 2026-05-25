@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talari Chaithanya Vamshi | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Custom Animated Cursor -->
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-outline"></div>
+    
+    <!-- Grid Overlay Background for Tech Feel -->
+    <div class="grid-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">TCV<span class="dot">.</span></a>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Education</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fa-solid fa-bars menu-icon"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer">
+        <div class="close-btn"><i class="fa-solid fa-xmark"></i></div>
+        <nav class="mobile-links">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">Education</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-glow animate-fade-in">SOFTWARE DEVELOPER</div>
+                <h1 class="hero-title animate-title">
+                    Hi, I'm <span class="gradient-text">Chaithanya Vamshi</span>
+                </h1>
+                <h2 class="hero-subtitle animate-subtitle">
+                    I am a <span id="typing-text"></span><span class="typed-cursor">|</span>
+                </h2>
+                <p class="hero-description animate-desc">
+                    A highly motivated <strong>Software Developer</strong> and IIITDM Kancheepuram undergraduate, specializing in building modern full-stack web applications, secure APIs, and responsive digital products.
+                </p>
+                <div class="hero-actions animate-buttons">
+                    <a href="#projects" class="btn btn-primary">Explore My Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="../Resume_Chaitanya_vamshi_professional.pdf" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-file-pdf"></i> Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card glass-panel">
+                    <div class="card-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="file-name">chaithanya_profile.py</span>
+                    </div>
+                    <div class="card-body">
+                        <pre><code><span class="keyword">class</span> <span class="class-name">Developer</span>:
+    <span class="keyword">def</span> <span class="function-name">__init__</span>(self):
+        self.name = <span class="string">"Talari Chaithanya Vamshi"</span>
+        self.major = <span class="string">"Electronics & Communication (ECE)"</span>
+        self.institute = <span class="string">"IIITDM Kancheepuram"</span>
+        
+    <span class="keyword">def</span> <span class="function-name">get_skills</span>(self):
+        <span class="keyword">return</span> {
+            <span class="string">"IoT"</span>: [<span class="string">"ESP32"</span>, <span class="string">"AD8232 ECG"</span>, <span class="string">"PCB Design"</span>],
+            <span class="string">"Web"</span>: [<span class="string">"Next.js"</span>, <span class="string">"React"</span>, <span class="string">"MERN Stack"</span>],
+            <span class="string">"AI"</span>: [<span class="string">"Gemini LLM"</span>, <span class="string">"FastAPI"</span>, <span class="string">"Pandas"</span>]
+        }
+
+<span class="comment"># Outputting portfolio metrics...</span>
+print(f<span class="string">"Graduating in: 2026"</span>)
+print(f<span class="string">"Current CGPA: 6.42/10.0"</span>)</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span class="scroll-text">Scroll Down</span>
+            <div class="mouse-icon">
+                <div class="mouse-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Academic Journey</span>
+                <h2 class="section-title">Education</h2>
+                <div class="header-bar"></div>
+            </div>
+            
+            <div class="timeline">
+                <!-- Card 1 -->
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022 - 2026</div>
+                    <div class="timeline-card glass-panel">
+                        <span class="edu-badge"><i class="fa-solid fa-graduation-cap"></i> B.Tech</span>
+                        <h3>Indian Institute of Information Technology, Design & Manufacturing (IIITDM), Kancheepuram</h3>
+                        <p class="edu-spec">Electronics & Communication Engineering (ECE)</p>
+                        <p class="edu-loc"><i class="fa-solid fa-location-dot"></i> Chennai, India</p>
+                        <div class="edu-footer">
+                            <span class="gpa-badge">CGPA: <strong>6.42 / 10.0</strong></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-card glass-panel">
+                        <span class="edu-badge"><i class="fa-solid fa-school"></i> 12th / Intermediate</span>
+                        <h3>Narayana College</h3>
+                        <p class="edu-spec">AP State Board (MPC)</p>
+                        <p class="edu-loc"><i class="fa-solid fa-location-dot"></i> Nellore, India</p>
+                        <div class="edu-footer">
+                            <span class="gpa-badge">CGPA: <strong>8.4 / 10.0</strong></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2020</div>
+                    <div class="timeline-card glass-panel">
+                        <span class="edu-badge"><i class="fa-solid fa-book"></i> 10th / SSC</span>
+                        <h3>St. Joseph's School</h3>
+                        <p class="edu-spec">State Board of Secondary Education</p>
+                        <p class="edu-loc"><i class="fa-solid fa-location-dot"></i> Nellore, India</p>
+                        <div class="edu-footer">
+                            <span class="gpa-badge">Percentage: <strong>67.0%</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">My Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="header-bar"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: GymAI -->
+                <div class="project-card glass-panel reveal-on-scroll">
+                    <div class="project-header-img py-img">
+                        <i class="fa-solid fa-dumbbell project-type-icon"></i>
+                        <div class="project-overlay-glow"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-badge">Web Application</span>
+                        <h3>GymAI – AI Fitness & Diet Planner</h3>
+                        <p>A responsive, conversational AI fitness assistant using Next.js, React, and Gemini LLM. Supports real-time AI nutrition tracking and voice interaction.</p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Gemini LLM</span>
+                            <span class="tag">Vapi AI</span>
+                            <span class="tag">Clerk</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="btn-text open-modal" data-modal="modal-gym"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            <a href="https://gym-ai-rosy.vercel.app/" target="_blank" class="btn-text"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Chat App -->
+                <div class="project-card glass-panel reveal-on-scroll">
+                    <div class="project-header-img chat-img">
+                        <i class="fa-solid fa-comments project-type-icon"></i>
+                        <div class="project-overlay-glow"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-badge">Full Stack</span>
+                        <h3>Real-time Chat Application</h3>
+                        <p>A MERN stack chat application utilizing Socket.io for immediate bi-directional event communication and Zustand for client state management.</p>
+                        <div class="project-tags">
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Socket.io</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="btn-text open-modal" data-modal="modal-chat"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            <a href="https://chat-app-wiyf.onrender.com/login" target="_blank" class="btn-text"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Smartwatch -->
+                <div class="project-card glass-panel reveal-on-scroll">
+                    <div class="project-header-img iot-img">
+                        <i class="fa-solid fa-microchip project-type-icon"></i>
+                        <div class="project-overlay-glow"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-badge">ECE & IoT</span>
+                        <h3>Health Wearable Smartwatch</h3>
+                        <p>An ESP32-powered smartwatch tracking vitals (heart rate, ECG waveforms, temperature, SpO2) and syncing data to a real-time cloud dashboard.</p>
+                        <div class="project-tags">
+                            <span class="tag">ESP32</span>
+                            <span class="tag">AD8232 ECG</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">PCB Design</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="btn-text open-modal" data-modal="modal-smartwatch"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            <a href="https://github.com/Chaithanya-vamshi/Health_Monitoring_Dashboard_EC22B1071" target="_blank" class="btn-text"><i class="fa-solid fa-code"></i> GitHub Link</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">My Stack</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="header-bar"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Skill Group 1 -->
+                <div class="skill-card glass-panel reveal-on-scroll">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Languages</h3>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>Python</span><span>85%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>JavaScript / TypeScript</span><span>80%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 80%"></div></div>
+                    </div>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>SQL</span><span>75%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 75%"></div></div>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="chip">Python</span>
+                        <span class="chip">JavaScript</span>
+                        <span class="chip">TypeScript</span>
+                        <span class="chip">SQL</span>
+                    </div>
+                </div>
+                
+                <!-- Skill Group 2 -->
+                <div class="skill-card glass-panel reveal-on-scroll">
+                    <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Frameworks & Web</h3>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>Next.js / React</span><span>80%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 80%"></div></div>
+                    </div>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>Node.js / Express</span><span>78%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 78%"></div></div>
+                    </div>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>FastAPI / Streamlit</span><span>75%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 75%"></div></div>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="chip">Next.js</span>
+                        <span class="chip">React</span>
+                        <span class="chip">Node.js</span>
+                        <span class="chip">Express</span>
+                        <span class="chip">FastAPI</span>
+                        <span class="chip">Tailwind CSS</span>
+                    </div>
+                </div>
+                
+                <!-- Skill Group 3 -->
+                <div class="skill-card glass-panel reveal-on-scroll">
+                    <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Embedded & IoT (ECE)</h3>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>Microcontrollers (ESP32)</span><span>90%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>Sensors & Biopotentials (AD8232)</span><span>85%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>PCB Design & ECAD</span><span>70%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 70%"></div></div>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="chip">ESP32</span>
+                        <span class="chip">Arduino</span>
+                        <span class="chip">AD8232 (ECG)</span>
+                        <span class="chip">PCB Routing</span>
+                        <span class="chip">I2C / SPI</span>
+                        <span class="chip">Sensor Fusion</span>
+                    </div>
+                </div>
+
+                <!-- Skill Group 4 -->
+                <div class="skill-card glass-panel reveal-on-scroll">
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Databases & Cloud</h3>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>NoSQL (MongoDB / Firebase)</span><span>82%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 82%"></div></div>
+                    </div>
+                    <div class="skill-meter">
+                        <div class="meter-info"><span>Relational (PostgreSQL / SQLite)</span><span>75%</span></div>
+                        <div class="meter-bar"><div class="meter-fill" style="width: 75%"></div></div>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="chip">MongoDB</span>
+                        <span class="chip">Firebase</span>
+                        <span class="chip">PostgreSQL</span>
+                        <span class="chip">SQLite</span>
+                        <span class="chip">Prisma ORM</span>
+                        <span class="chip">Git/GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="header-bar"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info reveal-on-scroll">
+                    <h3>Let's Collaborate</h3>
+                    <p>Have an interesting project, job opportunity, or want to discuss IoT and web full-stack development? Feel free to reach out using any of the channels below.</p>
+                    
+                    <div class="contact-list">
+                        <a href="tel:+916301068893" class="contact-item-link">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-detail">
+                                <span>Call Me</span>
+                                <strong>+91 6301068893</strong>
+                            </div>
+                        </a>
+                        <a href="mailto:chaitanyavamshi2424@gmail.com" class="contact-item-link">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-detail">
+                                <span>Email Me</span>
+                                <strong>chaitanyavamshi2424@gmail.com</strong>
+                            </div>
+                        </a>
+                        <a href="http://www.linkedin.com/in/talari-chaithanya-vamshi" target="_blank" class="contact-item-link">
+                            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div class="contact-detail">
+                                <span>LinkedIn Connection</span>
+                                <strong>linkedin.com/in/talari-chaithanya-vamshi</strong>
+                            </div>
+                        </a>
+                        <a href="http://github.com/Chaithanya-vamshi" target="_blank" class="contact-item-link">
+                            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                            <div class="contact-detail">
+                                <span>GitHub Repository</span>
+                                <strong>github.com/Chaithanya-vamshi</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container glass-panel reveal-on-scroll">
+                    <form id="portfolio-contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" required placeholder=" ">
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" required placeholder=" " rows="4"></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Talari Chaithanya Vamshi. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="http://www.linkedin.com/in/talari-chaithanya-vamshi" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="http://github.com/Chaithanya-vamshi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:chaitanyavamshi2424@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <div id="back-to-top" class="back-to-top-btn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+    <!-- Modals -->
+    <!-- Modal 1: GymAI -->
+    <div id="modal-gym" class="modal-overlay">
+        <div class="modal-content glass-panel">
+            <div class="modal-close"><i class="fa-solid fa-xmark"></i></div>
+            <div class="modal-header">
+                <span class="project-badge">Web Application</span>
+                <h2>GymAI – AI Fitness & Diet Planner</h2>
+                <div class="header-bar"></div>
+            </div>
+            <div class="modal-body">
+                <h3>Overview</h3>
+                <p>GymAI is an AI-powered conversational fitness coach and nutritional planner designed to build customized workout regimens and diet programs based on user profiles. The application features integrated voice control alongside an intuitive web dashboard.</p>
+                
+                <h3>Key System Features</h3>
+                <ul>
+                    <li><strong>Conversational voice interface</strong> integrated via Vapi AI, allowing users to talk seamlessly to their virtual AI personal trainer.</li>
+                    <li><strong>Gemini LLM engine</strong> utilized to generate dynamic, responsive workout schedules and localized calorie-conscious meal plans.</li>
+                    <li><strong>Robust authentication</strong> built using Clerk Auth, guaranteeing secure user states and persistent personal preferences.</li>
+                    <li><strong>CI/CD Deployment</strong> hosted on Vercel with zero downtime updates.</li>
+                </ul>
+                
+                <h3>Tech Stack</h3>
+                <div class="project-tags">
+                    <span class="tag">Next.js 14</span>
+                    <span class="tag">React 18</span>
+                    <span class="tag">Tailwind CSS</span>
+                    <span class="tag">Gemini API</span>
+                    <span class="tag">Vapi AI</span>
+                    <span class="tag">Clerk Auth</span>
+                    <span class="tag">Vercel</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="https://gym-ai-rosy.vercel.app/" target="_blank" class="btn btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visit Website</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Chat App -->
+    <div id="modal-chat" class="modal-overlay">
+        <div class="modal-content glass-panel">
+            <div class="modal-close"><i class="fa-solid fa-xmark"></i></div>
+            <div class="modal-header">
+                <span class="project-badge">Full Stack</span>
+                <h2>Real-time Chat Application</h2>
+                <div class="header-bar"></div>
+            </div>
+            <div class="modal-body">
+                <h3>Overview</h3>
+                <p>A robust messaging platform designed with modern user expectations in mind. Employs bi-directional event loops for continuous, real-time message exchange and user status tracking with secure encrypted sessions.</p>
+                
+                <h3>Key System Features</h3>
+                <ul>
+                    <li><strong>Real-time bi-directional messaging</strong> driven by Socket.io, enabling instant message propagation, typing indicators, and presence updates.</li>
+                    <li><strong>Global client state management</strong> using Zustand, avoiding nested state drilling and ensuring efficient DOM updates.</li>
+                    <li><strong>Security frameworks</strong> utilizing JSON Web Tokens (JWT) for secure authentication and bcrypt for password encryption.</li>
+                    <li><strong>Modern UI</strong> styled using Tailwind CSS and Daisy UI, equipped with client/server validation and responsive toast notifications.</li>
+                </ul>
+                
+                <h3>Tech Stack</h3>
+                <div class="project-tags">
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">Express.js</span>
+                    <span class="tag">React</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Socket.io</span>
+                    <span class="tag">Zustand</span>
+                    <span class="tag">JWT / Bcrypt</span>
+                    <span class="tag">Render</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="https://chat-app-wiyf.onrender.com/login" target="_blank" class="btn btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Live Chat</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Smartwatch -->
+    <div id="modal-smartwatch" class="modal-overlay">
+        <div class="modal-content glass-panel">
+            <div class="modal-close"><i class="fa-solid fa-xmark"></i></div>
+            <div class="modal-header">
+                <span class="project-badge">ECE & IoT Final Year Project</span>
+                <h2>Health Monitoring Wearable Smartwatch</h2>
+                <div class="header-bar"></div>
+            </div>
+            <div class="modal-body">
+                <h3>Overview</h3>
+                <p>A custom low-cost (&#8377;1,971) IoT wearable smartwatch designed to gather and analyze continuous vital physiological indicators. Designed from breadboard schematic routing to custom PCB assembly as an ECE Bachelor of Technology thesis project under guide <strong>Dr. Priyanka Kokil</strong> (Associate Professor, ECE, IIITDM Kancheepuram).</p>
+                
+                <h3>Key Embedded Features</h3>
+                <ul>
+                    <li><strong>AD8232 single-lead biopotential analog front-end</strong> integrated to sample, filter, and output clean electrocardiogram (ECG) P-QRS-T electrical waveforms through the ESP32 12-bit ADC.</li>
+                    <li><strong>Stress Detection Engine</strong> implementing a heart rate variability (HRV) algorithm based on the Root Mean Square of Successive Differences (RMSSD) calculation of successive inter-beat (RR) intervals:
+                        <div class="math-block">RMSSD = &radic;( &Sigma; (RR<sub>i+1</sub> - RR<sub>i</sub>)<sup>2</sup> / (N - 1) )</div>
+                    </li>
+                    <li><strong>Multi-Sensor Hub (I2C)</strong> tracking heart rate / blood oxygen (MAX30102 PPG), contactless body temperature (MLX90614 Infrared), atmospheric pressure / altitude (BMP280), and 6-axis activity tracking (MPU6050 Accelerometer/Gyroscope).</li>
+                    <li><strong>Polished User Interface</strong>: Custom GUI drawn on a Waveshare 1.28-inch Round LCD (GC9A01 driver) utilizing high-speed SPI, rendering a live-scrolling ECG waveform and analog clock overlay.</li>
+                    <li><strong>Cloud Synchronization</strong>: Pushing sensor structures instantly to a Firebase Realtime Database and syncing with a Blynk IoT mobile dashboard for remote clinical assessment.</li>
+                </ul>
+                
+                <h3>System Architecture</h3>
+                <div class="architecture-flow">
+                    <div class="arch-box">Sensors Layer (MAX30102, AD8232, MLX90614, etc.)</div>
+                    <div class="arch-arrow"><i class="fa-solid fa-arrow-down"></i> (I2C / ADC Analog)</div>
+                    <div class="arch-box highlight">Microcontroller Layer (ESP32 Processor / FreeRTOS / Arduino IDE)</div>
+                    <div class="arch-arrow"><i class="fa-solid fa-arrow-down"></i> (SPI & WiFi)</div>
+                    <div class="arch-grid">
+                        <div class="arch-box-small">Local Screen (GC9A01 Touch LCD)</div>
+                        <div class="arch-box-small">Cloud Dashboard (Firebase & Blynk)</div>
+                    </div>
+                </div>
+                
+                <h3>Tech Stack</h3>
+                <div class="project-tags">
+                    <span class="tag">ESP32 Core</span>
+                    <span class="tag">Embedded C++</span>
+                    <span class="tag">AD8232 (ECG)</span>
+                    <span class="tag">GC9A01 LCD Driver</span>
+                    <span class="tag">Firebase RTDB</span>
+                    <span class="tag">Blynk IoT</span>
+                    <span class="tag">PCB Design</span>
+                    <span class="tag">Sensor Fusion</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="https://github.com/Chaithanya-vamshi/Health_Monitoring_Dashboard_EC22B1071" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> View Dashboard Code in GitHub</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
